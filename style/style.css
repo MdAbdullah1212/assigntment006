@@ -1,0 +1,8 @@
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+.active{
+    background-color: #8ccca4;
+    color: rgb(42, 42, 42);
+}
